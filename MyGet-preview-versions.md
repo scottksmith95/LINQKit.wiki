@@ -1,5 +1,5 @@
 # MyGet
-Preview builds NUGet builds are available at this feed: https://www.myget.org/F/linqkit/api/v3/index.json
+Preview builds NuGet builds are available at this feed: https://www.myget.org/F/linqkit/api/v3/index.json
 
 ## Configuration in Visual Studio
 ### Manage User Packages
