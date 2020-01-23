@@ -14,4 +14,5 @@ Preview builds NuGet builds are available at this feed: https://www.myget.org/F/
 Now you can use the preview NuGet in your application
 
 5. Switch the feed
-6. Select the version you want to use
+6. Tick `Include prerelease` checkbox
+7. Select the version you want to use
