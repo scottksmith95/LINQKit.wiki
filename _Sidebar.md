@@ -2,4 +2,4 @@
 * [[Home]]
 * [[MyGet Preview Versions]]
 * Advanced
-  * [[Client <> Service evaluation]]
+  * [[Client v.s. Service side evaluation]]
